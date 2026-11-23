@@ -6,9 +6,13 @@
 
 ## 文章目录
 
+- [用 ChatGPT Work 做表格和幻灯片：官方推荐的 5 个要素和 3 个现成提示词](guides/chatgpt-work-prompts-spreadsheet-slides.md)
+- [Codex 桌面版在 Mac 上一打开就闪退？先换静态壁纸，再试 Show on all Spaces](guides/codex-desktop-mac-crash-on-launch-fix.md)
+- [Codex 连不上、流式中断？先检查 WebSocket 和代理](guides/codex-websocket-streaming-blocked-fix.md)
+- [OpenAI API Key 泄露了怎么办？立刻轮换，再设有效期、花费上限和 IP 白名单](guides/openai-api-key-safety-leak-rotate.md)
+- [OpenAI API Key 怎么获取？国内怎么开通并购买预付费额度](guides/openai-api-signup-prepaid-credit.md)
 - [Codex 怎么用 GPT-6.2？切换命令、config.toml 写法，以及 Astra 和 Sol 怎么分工](guides/codex-gpt-6-2-astra-sol-guide.md)
 - [Codex 怎么接 MCP 服务器？CLI、桌面版、IDE 三种加法和 config.toml 写法](guides/codex-mcp-server-setup.md)
-- [Codex 连不上、流式中断？先检查 WebSocket 和代理](guides/codex-websocket-streaming-blocked-fix.md)
 - [OpenAI API 速率限制怎么看、怎么提？RPM、TPM 和 Build、Launch、Grow 三档一次讲清](guides/openai-api-rate-limits-usage-tiers.md)
 - [Codex CLI 0.171.0 更新了什么？GPT-6.2 Sol 成默认选项，终端工作区默认打开](guides/codex-cli-0-171-gpt-6-2-sol-default.md)
 - [Codex CLI 终端工作区怎么开：tui_workspace 分屏侧边对话、多标签、搜旧任务和 GIF 生成上手](guides/codex-cli-tui-workspace-side-chat-tabs.md)
@@ -45,7 +49,6 @@
 - [OpenAI API 付款失败怎么办？开发者信用卡被拒、预付加额不成功](guides/openai-api-billing-payment-failed.md)
 - [如何取消 OpenAI API 自动扣费？关闭自动充值、设置花费上限，以及取消 ChatGPT 后 API 和 Codex 还能不能用](guides/openai-api-cancel-auto-recharge-usage-limits.md)
 - [OpenAI API 429 怎么办？insufficient_quota、限流和额度用尽怎么分](guides/openai-api-error-codes-fix.md)
-- [OpenAI API Key 怎么获取？国内怎么开通并购买预付费额度](guides/openai-api-signup-prepaid-credit.md)
 - [团队怎么给 OpenAI API 加额？组织账单、成员权限和花费上限](guides/openai-api-team-organization-billing.md)
 - [Pro 送的 API 额度能在 Codex 里用吗？官方写明不支持，这些用途才划算](guides/chatgpt-pro-api-credits-codex.md)
 - [Codex 桌面版卡顿、会话加载慢怎么办？按这个顺序排查，先别急着重装](guides/codex-app-slow-freezing-fix.md)

@@ -2,7 +2,7 @@
 title: "Codex 连不上、流式中断？先检查 WebSocket 和代理"
 description: "先确认不是服务故障，再检查代理、防火墙和 TLS 检查有没有拦住 WebSocket 长连接。"
 date: "2026-11-20"
-updated: "2026-11-21"
+updated: "2026-11-23"
 topic: "codex"
 category: "问题排查"
 tags:

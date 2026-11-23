@@ -2,7 +2,7 @@
 title: "OpenAI API Key 怎么获取？国内怎么开通并购买预付费额度"
 description: "先在 API 平台完成开通和预付费加额，再到官方页面创建密钥。完整密钥只显示一次，不要和别人共用。"
 date: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-11-23"
 topic: "help"
 category: "API 指南"
 tags:
