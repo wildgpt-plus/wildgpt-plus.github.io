@@ -35,4 +35,13 @@
 - [Cursor、Copilot 和 Codex 怎么选？对比指南](https://wildgpt.plus/zh/guides/cursor-copilot-codex-comparison/)
 - [Codex 并行任务防冲突：Worktree 实操](https://wildgpt.plus/zh/guides/codex-parallel-worktrees-multi-task-workflow/)
 
+## Codex 额度重置 4 步自查
+
+1. 终端输入 `/status` 查看当前 5 小时和每周剩余额度。
+2. 打开网页 `Settings -> Usage` 核对刷新倒计时（含 12 月 28 日假期全员重置状态）。
+3. 确认客户端登录邮箱与已开通套餐的账号一致。
+4. 确认使用 ChatGPT 账号登录而非 API Key 扣费。
+
+详见：[Codex 额度重置怎么查？剩余额度与刷新时间](https://wildgpt.plus/zh/guides/codex-usage-remaining-check/)
+
 在线版：[Codex 上手速查](https://wildgpt-plus.github.io/codex/) · 开通套餐：[WildGPT 套餐与实时价格](https://wildgpt.plus/zh/#plans)

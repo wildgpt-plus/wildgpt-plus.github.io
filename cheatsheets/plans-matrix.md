@@ -4,8 +4,8 @@
 
 | 套餐 | WildGPT 价格 | 适合谁 | 选型要点 |
 | --- | --- | --- | --- |
-| ChatGPT Go | ¥69/月 | 日常问答、写作，偶尔做图 | 能出图，但没有「先思考再出图」 |
-| ChatGPT Plus | ¥139/月 | 经常写作、做图，开始用 Codex | 支持先思考再出图 |
+| ChatGPT Go | ¥69/月 | 日常问答、写作，偶尔做图 | 官方 $8/月；不含 GPT-6.3 Astra，无「先思考再出图」 |
+| ChatGPT Plus | ¥139/月 | 经常写作、做图，开始用 Codex | 官方 $20/月；含 GPT-6.3 Astra、Codex 与先思考再出图 |
 | ChatGPT Plus 年卡 | ¥1599/年 | 确定长期使用 Plus | 一次开通一年 |
 | ChatGPT Pro 100 | ¥699/月 | Plus 额度经常不够 | Pro 目前没有 5 小时限制 |
 | ChatGPT Pro 200 | ¥1279/月 | 每天长时间跑 Codex | 用量档位高于 Pro 100 |
@@ -16,15 +16,18 @@
 - 「3 倍用量」指同一套餐下 GPT-6.3 Astra 的包含用量约为 GPT-6.2 Astra 的 3 倍，不是套餐总额度翻倍。
 - Codex 用 ChatGPT 账号登录时消耗套餐额度；用 API Key 登录时按 token 从 API 余额扣费。
 - 估算 Codex 消耗时不要只看总 token：缓存命中、272K 长上下文阈值和 Fast 模式都会明显改变消耗。
-- 终端输入 `/status` 可查看剩余额度，网页 Usage 页可看重置时间。
+- **Codex 额度重置了吗？4 步确认**（含 12 月 28 日假期全员重置核对）：① 终端输入 `/status` 看剩余百分比；② 网页 Settings → Usage 核对 5 小时与每周刷新倒计时；③ 确认登录邮箱和当前套餐一致；④ 确认不是用 API Key 登录。详见 [Codex 额度重置怎么查](https://wildgpt.plus/zh/guides/codex-usage-remaining-check/)。
+- **Plus 多少钱一个月？** 官方 $20/月（Go $8/月，Pro $100/$200/$500）；WildGPT 人民币价 Go ¥69/月、Plus ¥139/月（年卡 ¥1599）、Pro 100 ¥699/月起。详见 [ChatGPT Plus 多少钱？Go、Pro 价格对比](https://wildgpt.plus/zh/guides/chatgpt-plus-monthly-cost-go-pro-guide/)。
 
 ## 延伸阅读
 
-- [ChatGPT Go 和 Plus 区别：画图额度怎么选](https://wildgpt.plus/zh/guides/chatgpt-go-vs-plus-images-2-6/)
+- [ChatGPT Go 和 Plus 区别：价格额度怎么选](https://wildgpt.plus/zh/guides/chatgpt-go-vs-plus-images-2-6/)
+- [ChatGPT Plus 多少钱？Go、Pro 价格对比](https://wildgpt.plus/zh/guides/chatgpt-plus-monthly-cost-go-pro-guide/)
+- [ChatGPT Plus 和 Pro 区别：价格用量对照](https://wildgpt.plus/zh/guides/chatgpt-plus-vs-pro-usage-price-choice/)
 - [ChatGPT Plus 额度够用吗？GPT-6.3 用量详解](https://wildgpt.plus/zh/guides/chatgpt-plus-gpt-6-3-astra-usage/)
 - [ChatGPT Pro 送的 API 额度能用在 Codex 吗](https://wildgpt.plus/zh/guides/chatgpt-pro-api-credits-codex/)
 - [Codex 用 API Key 计费吗？和订阅登录区别](https://wildgpt.plus/zh/guides/codex-api-key-billing/)
-- [Codex 剩余额度怎么看？/status 与省额技巧](https://wildgpt.plus/zh/guides/codex-usage-remaining-check/)
+- [Codex 额度重置怎么查？剩余额度与刷新时间](https://wildgpt.plus/zh/guides/codex-usage-remaining-check/)
 - [Codex 额度按 Token 怎么算？缓存与模型分工](https://wildgpt.plus/zh/guides/codex-pro-token-estimation-model-routing-guide/)
 - [ChatGPT Chat 和 Work 合并了？区别与额度](https://wildgpt.plus/zh/guides/chatgpt-chat-work-tabs-merge/)
 

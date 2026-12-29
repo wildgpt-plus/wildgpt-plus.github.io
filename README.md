@@ -15,6 +15,13 @@
 
 另外，[指南速查卡片](https://wildgpt-plus.github.io/guides/) 保留了此前已发布的 `/guides/<slug>/` 地址，每张卡片给出一句话要点并链接到 WildGPT 官网原文。
 
+## 近期精选更新
+
+- [ChatGPT Plus 多少钱？Go、Pro 价格对比](https://wildgpt.plus/zh/guides/chatgpt-plus-monthly-cost-go-pro-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-plus-monthly-cost-go-pro-guide/)）
+- [ChatGPT Plus 和 Pro 区别：价格用量对照](https://wildgpt.plus/zh/guides/chatgpt-plus-vs-pro-usage-price-choice/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-plus-vs-pro-usage-price-choice/)）
+- [ChatGPT Go 和 Plus 区别：价格额度怎么选](https://wildgpt.plus/zh/guides/chatgpt-go-vs-plus-images-2-6/)
+- [Codex 额度重置怎么查？剩余额度与刷新时间](https://wildgpt.plus/zh/guides/codex-usage-remaining-check/)
+
 ## 常用入口
 
 - WildGPT 官网：<https://wildgpt.plus/zh/>
