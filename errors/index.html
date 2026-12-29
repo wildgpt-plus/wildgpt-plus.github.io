@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 与 ChatGPT 报错速查表：429 登录失败</title>
+<meta name="description" content="Codex 与 ChatGPT 常见报错速查：token_exchange_failed、429、insufficient_quota、内容无法显示、桌面版卡顿闪退与 API 扣费限流排查。">
+<link rel="canonical" href="https://wildgpt-plus.github.io/errors/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="WildGPT 开发者速查站">
+<meta property="og:title" content="Codex 与 ChatGPT 报错速查表：429 登录失败">
+<meta property="og:description" content="Codex 与 ChatGPT 常见报错速查：token_exchange_failed、429、insufficient_quota、内容无法显示、桌面版卡顿闪退与 API 扣费限流排查。">
+<meta property="og:url" content="https://wildgpt-plus.github.io/errors/">
+<meta property="og:image" content="https://wildgpt-plus.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/cheatsheet.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Codex 与 ChatGPT 报错速查表：429 登录失败", "description": "Codex 与 ChatGPT 常见报错速查：token_exchange_failed、429、insufficient_quota、内容无法显示、桌面版卡顿闪退与 API 扣费限流排查。", "url": "https://wildgpt-plus.github.io/errors/", "inLanguage": "zh-CN", "dateModified": "2026-12-29", "isPartOf": {"@type": "WebSite", "name": "WildGPT 开发者速查站", "url": "https://wildgpt-plus.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OpenAI API 和 Codex 报错汇总：按错误码排查", "url": "https://wildgpt.plus/zh/guides/openai-api-codex-errors-hub/"}, {"@type": "ListItem", "position": 2, "name": "Codex token_exchange_failed 修复", "url": "https://wildgpt.plus/zh/guides/codex-login-token-exchange-failed-fix/"}, {"@type": "ListItem", "position": 3, "name": "OpenAI API 429 报错怎么解决？额度与限流", "url": "https://wildgpt.plus/zh/guides/openai-api-error-codes-fix/"}, {"@type": "ListItem", "position": 4, "name": "OpenAI API credit_balance_exhausted 怎么办？", "url": "https://wildgpt.plus/zh/guides/openai-api-credit-balance-exhausted-fix/"}, {"@type": "ListItem", "position": 5, "name": "OpenAI API 速率限制：RPM、TPM 与提档", "url": "https://wildgpt.plus/zh/guides/openai-api-rate-limits-usage-tiers/"}, {"@type": "ListItem", "position": 6, "name": "Codex 提示内容无法显示怎么办？安全检查拦截处理", "url": "https://wildgpt.plus/zh/guides/codex-content-cant-be-shown-fix/"}, {"@type": "ListItem", "position": 7, "name": "Codex 卡顿、加载慢怎么办？桌面版 6 步排查", "url": "https://wildgpt.plus/zh/guides/codex-app-slow-freezing-fix/"}, {"@type": "ListItem", "position": 8, "name": "Codex Mac 桌面版打开就闪退？先换静态壁纸再试", "url": "https://wildgpt.plus/zh/guides/codex-desktop-mac-crash-on-launch-fix/"}, {"@type": "ListItem", "position": 9, "name": "Codex 连不上、流式中断？WebSocket 和代理排查", "url": "https://wildgpt.plus/zh/guides/codex-websocket-streaming-blocked-fix/"}, {"@type": "ListItem", "position": 10, "name": "ChatGPT 故障发不出消息？报错排查与状态页", "url": "https://wildgpt.plus/zh/guides/chatgpt-paid-plans-errors-nov-4/"}, {"@type": "ListItem", "position": 11, "name": "OpenAI API 付款失败、信用卡被拒怎么办？", "url": "https://wildgpt.plus/zh/guides/openai-api-billing-payment-failed/"}, {"@type": "ListItem", "position": 12, "name": "context_length_exceeded 怎么解决？API 上下文超限", "url": "https://wildgpt.plus/zh/guides/openai-api-context-length-exceeded-fix/"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "看到 429 就应该重试吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定。先读 error.code：余额不足或触及花费上限时重试没用，要去账单页处理；只有请求过快或服务过载才适合等待后重试。"}}, {"@type": "Question", "name": "Codex 提示内容无法显示是账号问题吗？", "acceptedAnswer": {"@type": "Answer", "text": "通常是这次输出被安全检查拦截。先收窄任务范围、只保留必要上下文，并把 AGENTS.md 保持精简。"}}, {"@type": "Question", "name": "Codex 桌面版卡顿怎么判断原因？", "acceptedAnswer": {"@type": "Answer", "text": "先分清是一个会话卡住还是整个应用变慢。单会话多半是会话太长或在等审批，整个应用再查退出方式、项目大小和网络。"}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/wildgpt-mark.svg" alt="" width="26" height="26">WildGPT <small>// dev cheatsheets</small></a>
+<nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/plans/">套餐选型</a><a href="/codex/">Codex 上手</a><a href="/errors/" aria-current="page">报错速查</a><a href="/workflows/">工作流</a><a href="/guides/">指南卡片</a><a href="https://wildgpt.plus/zh/" rel="noopener">WildGPT 官网</a></nav>
+</div></header>
+<main id="content">
+<nav class="crumbs wrap" aria-label="面包屑"><a href="/">首页</a> / <span>报错速查</span></nav>
+<section class="wrap"><p class="kicker" style="margin-top:18px">03 / error lookup</p><h1>高频报错与故障速查表</h1>
+<p class="lede">先抄下错误码或报错原文，在表里找到对应行，按「先做什么」处理，再打开完整排查指南。</p>
+<div class="quick"><strong>排查总原则：</strong>登录类先查网络，429 先看 error.code 区分余额和限流，桌面版先分清是单个会话还是整个应用，ChatGPT 发不出消息先看官方状态页。</div>
+<h2>错误码与现象对照</h2><div class="tablewrap"><table><thead><tr><th>报错 / 现象</th><th>出现位置</th><th>典型表现</th><th>先做什么</th><th>完整排查</th></tr></thead><tbody><tr><td><code>token_exchange_failed</code></td><td>Codex 登录</td><td>浏览器显示登录成功，客户端却报错</td><td>换一个稳定的网络节点后重试；仍失败就在安全设置里开启设备码登录，运行 <code>codex login --device-auth</code></td><td><a href="https://wildgpt.plus/zh/guides/codex-login-token-exchange-failed-fix/">Codex token_exchange_failed 修复</a></td></tr>
+<tr><td><code>429 / insufficient_quota</code></td><td>OpenAI API</td><td>error.code 指向余额或花费上限</td><td>不要循环重试，去账单页检查余额和花费上限</td><td><a href="https://wildgpt.plus/zh/guides/openai-api-error-codes-fix/">OpenAI API 429 报错怎么解决？额度与限流</a></td></tr>
+<tr><td><code>429 / rate_limit_exceeded</code></td><td>OpenAI API</td><td>请求过快，超过 RPM 或 TPM</td><td>按 Retry-After 等待后重试，或降低并发；长期不够用再看档位</td><td><a href="https://wildgpt.plus/zh/guides/openai-api-rate-limits-usage-tiers/">OpenAI API 速率限制：RPM、TPM 与提档</a></td></tr>
+<tr><td><code>credit_balance_exhausted</code></td><td>OpenAI API</td><td>预付费余额归零</td><td>重试无效，先补充余额，再设预算和上限</td><td><a href="https://wildgpt.plus/zh/guides/openai-api-credit-balance-exhausted-fix/">OpenAI API credit_balance_exhausted 怎么办？</a></td></tr>
+<tr><td><code>context_length_exceeded</code></td><td>OpenAI API</td><td>本次请求的上下文超过模型上限</td><td>删减输入或总结旧对话后开新会话，不是额度问题</td><td><a href="https://wildgpt.plus/zh/guides/openai-api-context-length-exceeded-fix/">context_length_exceeded 怎么解决？API 上下文超限</a></td></tr>
+<tr><td><code>内容无法显示</code></td><td>Codex</td><td>安全检查拦截了这次输出</td><td>收窄任务范围，只给必要上下文，精简 AGENTS.md</td><td><a href="https://wildgpt.plus/zh/guides/codex-content-cant-be-shown-fix/">Codex 提示内容无法显示怎么办？安全检查拦截处理</a></td></tr>
+<tr><td><code>卡顿 / 加载慢</code></td><td>Codex 桌面版</td><td>单个会话卡住，或整个应用变慢</td><td>单会话先看是否在等审批或会话过长；整个应用再查退出方式、项目大小和网络</td><td><a href="https://wildgpt.plus/zh/guides/codex-app-slow-freezing-fix/">Codex 卡顿、加载慢怎么办？桌面版 6 步排查</a></td></tr>
+<tr><td><code>Mac 打开就闪退</code></td><td>Codex 桌面版</td><td>更新后启动几秒就退出</td><td>换成静态壁纸，检查多桌面设置后再启动</td><td><a href="https://wildgpt.plus/zh/guides/codex-desktop-mac-crash-on-launch-fix/">Codex Mac 桌面版打开就闪退？先换静态壁纸再试</a></td></tr>
+<tr><td><code>连不上 / 流式中断</code></td><td>Codex</td><td>WebSocket 长连接被中断</td><td>先看服务状态，再查代理、防火墙和 TLS 检查</td><td><a href="https://wildgpt.plus/zh/guides/codex-websocket-streaming-blocked-fix/">Codex 连不上、流式中断？WebSocket 和代理排查</a></td></tr>
+<tr><td><code>发不出消息</code></td><td>ChatGPT</td><td>对话一直转圈或提示出错</td><td>先看官方状态页，再查账号和网络</td><td><a href="https://wildgpt.plus/zh/guides/chatgpt-paid-plans-errors-nov-4/">ChatGPT 故障发不出消息？报错排查与状态页</a></td></tr>
+<tr><td><code>付款失败 / 卡被拒</code></td><td>OpenAI API 账单</td><td>购买预付费额度或自动充值失败</td><td>确认是卡被拒还是额度用完，这和 ChatGPT 套餐结账是两回事</td><td><a href="https://wildgpt.plus/zh/guides/openai-api-billing-payment-failed/">OpenAI API 付款失败、信用卡被拒怎么办？</a></td></tr></tbody></table></div>
+<h2>三类问题的判断顺序</h2>
+<div class="grid">
+<div class="card"><span class="tag">登录</span><h3>登录失败</h3><p>浏览器成功但客户端失败 → 查网络 → 设备码登录 → codex login status 确认。</p></div>
+<div class="card"><span class="tag">额度</span><h3>429 与扣费</h3><p>读 error.code → 余额或上限问题去账单页 → 限流才等待重试 → 检查 RPM / TPM 档位。</p></div>
+<div class="card"><span class="tag">客户端</span><h3>卡顿与闪退</h3><p>单会话还是整个应用 → 是否在等审批 → 项目大小与网络 → Mac 闪退先查动态壁纸。</p></div>
+</div>
+<h2>相关精选指南</h2><ul class="list"><li data-search="openai api 和 codex 报错汇总：按错误码排查 报错总入口：先抄下错误码或原文，再按错误码进入对应的排查步骤。 openai-api-codex-errors-hub"><a href="https://wildgpt.plus/zh/guides/openai-api-codex-errors-hub/">OpenAI API 和 Codex 报错汇总：按错误码排查</a><p>报错总入口：先抄下错误码或原文，再按错误码进入对应的排查步骤。</p></li>
+<li data-search="codex token_exchange_failed 修复 浏览器已登录成功，但令牌没换回客户端，多半卡在网络这一段。可换网络节点，或改用设备码登录。 codex-login-token-exchange-failed-fix"><a href="https://wildgpt.plus/zh/guides/codex-login-token-exchange-failed-fix/">Codex token_exchange_failed 修复</a><p>浏览器已登录成功，但令牌没换回客户端，多半卡在网络这一段。可换网络节点，或改用设备码登录。</p></li>
+<li data-search="openai api 429 报错怎么解决？额度与限流 429 不一定是限流：先读 error.code，余额不足或触及花费上限要去账单页处理，只有请求过快才适合等待后重试。 openai-api-error-codes-fix"><a href="https://wildgpt.plus/zh/guides/openai-api-error-codes-fix/">OpenAI API 429 报错怎么解决？额度与限流</a><p>429 不一定是限流：先读 error.code，余额不足或触及花费上限要去账单页处理，只有请求过快才适合等待后重试。</p></li>
+<li data-search="openai api credit_balance_exhausted 怎么办？ credit_balance_exhausted 表示预付费余额归零，重试没有用，先补充余额，再设置预算和上限。 openai-api-credit-balance-exhausted-fix"><a href="https://wildgpt.plus/zh/guides/openai-api-credit-balance-exhausted-fix/">OpenAI API credit_balance_exhausted 怎么办？</a><p>credit_balance_exhausted 表示预付费余额归零，重试没有用，先补充余额，再设置预算和上限。</p></li>
+<li data-search="openai api 速率限制：rpm、tpm 与提档 限流不等于没钱。在 limits 页面确认当前档位和撞到的指标（rpm 或 tpm），再决定放慢请求还是提升档位。 openai-api-rate-limits-usage-tiers"><a href="https://wildgpt.plus/zh/guides/openai-api-rate-limits-usage-tiers/">OpenAI API 速率限制：RPM、TPM 与提档</a><p>限流不等于没钱。在 Limits 页面确认当前档位和撞到的指标（RPM 或 TPM），再决定放慢请求还是提升档位。</p></li>
+<li data-search="codex 提示内容无法显示怎么办？安全检查拦截处理 提示内容无法显示时，不要换说法反复硬试；收窄任务范围，只保留必要上下文，并保持 agents.md 精简。 codex-content-cant-be-shown-fix"><a href="https://wildgpt.plus/zh/guides/codex-content-cant-be-shown-fix/">Codex 提示内容无法显示怎么办？安全检查拦截处理</a><p>提示内容无法显示时，不要换说法反复硬试；收窄任务范围，只保留必要上下文，并保持 AGENTS.md 精简。</p></li>
+<li data-search="codex 卡顿、加载慢怎么办？桌面版 6 步排查 先分清卡的是一个会话还是整个应用：前者多半是会话太长或在等审批，后者再查退出方式、项目大小和网络。 codex-app-slow-freezing-fix"><a href="https://wildgpt.plus/zh/guides/codex-app-slow-freezing-fix/">Codex 卡顿、加载慢怎么办？桌面版 6 步排查</a><p>先分清卡的是一个会话还是整个应用：前者多半是会话太长或在等审批，后者再查退出方式、项目大小和网络。</p></li>
+<li data-search="codex mac 桌面版打开就闪退？先换静态壁纸再试 更新后启动几秒就退出，并且用了动态壁纸或多桌面时，先换成静态壁纸再试。 codex-desktop-mac-crash-on-launch-fix"><a href="https://wildgpt.plus/zh/guides/codex-desktop-mac-crash-on-launch-fix/">Codex Mac 桌面版打开就闪退？先换静态壁纸再试</a><p>更新后启动几秒就退出，并且用了动态壁纸或多桌面时，先换成静态壁纸再试。</p></li>
+<li data-search="codex 连不上、流式中断？websocket 和代理排查 连不上或流式输出中断时，先看服务状态，再检查代理、防火墙和 tls 检查是否拦截了 websocket 长连接。 codex-websocket-streaming-blocked-fix"><a href="https://wildgpt.plus/zh/guides/codex-websocket-streaming-blocked-fix/">Codex 连不上、流式中断？WebSocket 和代理排查</a><p>连不上或流式输出中断时，先看服务状态，再检查代理、防火墙和 TLS 检查是否拦截了 WebSocket 长连接。</p></li>
+<li data-search="chatgpt 故障发不出消息？报错排查与状态页 chatgpt 发不出消息时，先看官方状态页，再检查账号和网络，不要一报错就反复登录、换设备。 chatgpt-paid-plans-errors-nov-4"><a href="https://wildgpt.plus/zh/guides/chatgpt-paid-plans-errors-nov-4/">ChatGPT 故障发不出消息？报错排查与状态页</a><p>ChatGPT 发不出消息时，先看官方状态页，再检查账号和网络，不要一报错就反复登录、换设备。</p></li>
+<li data-search="openai api 付款失败、信用卡被拒怎么办？ 这是 api 平台购买预付费额度或自动充值失败，不是 chatgpt 套餐结账。先分清是卡被拒还是额度已用完。 openai-api-billing-payment-failed"><a href="https://wildgpt.plus/zh/guides/openai-api-billing-payment-failed/">OpenAI API 付款失败、信用卡被拒怎么办？</a><p>这是 API 平台购买预付费额度或自动充值失败，不是 ChatGPT 套餐结账。先分清是卡被拒还是额度已用完。</p></li>
+<li data-search="context_length_exceeded 怎么解决？api 上下文超限 context_length_exceeded 不是额度用尽，而是这次请求内容太长。减少输入，或把长对话总结后换到新会话。 openai-api-context-length-exceeded-fix"><a href="https://wildgpt.plus/zh/guides/openai-api-context-length-exceeded-fix/">context_length_exceeded 怎么解决？API 上下文超限</a><p>context_length_exceeded 不是额度用尽，而是这次请求内容太长。减少输入，或把长对话总结后换到新会话。</p></li></ul>
+<p>更多错误码见 <a href="https://wildgpt.plus/zh/guides/openai-api-codex-errors-hub/">OpenAI API 和 Codex 报错汇总</a>。</p>
+<h2>常见问题</h2><details><summary>看到 429 就应该重试吗？</summary><p>不一定。先读 error.code：余额不足或触及花费上限时重试没用，要去账单页处理；只有请求过快或服务过载才适合等待后重试。</p></details>
+<details><summary>Codex 提示内容无法显示是账号问题吗？</summary><p>通常是这次输出被安全检查拦截。先收窄任务范围、只保留必要上下文，并把 AGENTS.md 保持精简。</p></details>
+<details><summary>Codex 桌面版卡顿怎么判断原因？</summary><p>先分清是一个会话卡住还是整个应用变慢。单会话多半是会话太长或在等审批，整个应用再查退出方式、项目大小和网络。</p></details>
+</section><section class="wrap"><div class="cta">
+<h2>需要开通或升级 ChatGPT 套餐？</h2>
+<ul><li>ChatGPT Go ¥69/月，Plus ¥139/月，Plus 年卡 ¥1599</li><li>Pro 100 ¥699/月，Pro 200 ¥1279/月，Pro 500 ¥3259/月</li><li>支付宝、微信付款，直充本人账户，进度随时可查，订阅期内有售后质保</li></ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/#plans">查看 WildGPT 套餐与实时价格</a><a class="btn" href="https://wildgpt.plus/zh/guides/">浏览 WildGPT 全部指南</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="cols"><a href="https://wildgpt.plus/zh/">WildGPT 官网</a><a href="https://wildgpt.plus/zh/#plans">套餐与实时价格</a><a href="https://wildgpt.plus/zh/guides/">全部使用指南</a><a href="/cheatsheets/plans-matrix.md">Markdown 速查表</a><a href="https://github.com/wildgpt-plus/wildgpt-plus.github.io">GitHub 仓库</a></div>
+<p>本站是 <a href="https://wildgpt.plus/zh/">WildGPT</a> 的 ChatGPT 与 Codex 开发者速查与排错精选，按场景重新整理对照表和排查顺序，完整步骤以官网指南为准。套餐价格更新于 2026-12-29。</p>
+</div></footer>
+</body>
+</html>

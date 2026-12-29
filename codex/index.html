@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 上手速查：CLI、IDE 插件与桌面端实战</title>
+<meta name="description" content="Codex 从安装登录、VS Code 与 Cursor 插件、桌面版，到 AGENTS.md 写法、权限模式、Persistent 长任务和多任务并行的上手顺序速查。">
+<link rel="canonical" href="https://wildgpt-plus.github.io/codex/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="WildGPT 开发者速查站">
+<meta property="og:title" content="Codex 上手速查：CLI、IDE 插件与桌面端实战">
+<meta property="og:description" content="Codex 从安装登录、VS Code 与 Cursor 插件、桌面版，到 AGENTS.md 写法、权限模式、Persistent 长任务和多任务并行的上手顺序速查。">
+<meta property="og:url" content="https://wildgpt-plus.github.io/codex/">
+<meta property="og:image" content="https://wildgpt-plus.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/cheatsheet.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Codex 上手速查：CLI、IDE 插件与桌面端实战", "description": "Codex 从安装登录、VS Code 与 Cursor 插件、桌面版，到 AGENTS.md 写法、权限模式、Persistent 长任务和多任务并行的上手顺序速查。", "url": "https://wildgpt-plus.github.io/codex/", "inLanguage": "zh-CN", "dateModified": "2026-12-29", "isPartOf": {"@type": "WebSite", "name": "WildGPT 开发者速查站", "url": "https://wildgpt-plus.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Codex 入门教程大全：安装、登录、权限与排错", "url": "https://wildgpt.plus/zh/guides/codex-getting-started-hub/"}, {"@type": "ListItem", "position": 2, "name": "Codex 怎么安装和登录？CLI 与桌面版教程", "url": "https://wildgpt.plus/zh/guides/codex-install-and-sign-in-guide/"}, {"@type": "ListItem", "position": 3, "name": "VS Code、Cursor 安装 Codex 插件教程", "url": "https://wildgpt.plus/zh/guides/codex-vscode-cursor-ide-guide/"}, {"@type": "ListItem", "position": 4, "name": "ChatGPT Windows 桌面版怎么更新？", "url": "https://wildgpt.plus/zh/guides/chatgpt-desktop-windows-update-gpt-6-3/"}, {"@type": "ListItem", "position": 5, "name": "Codex AGENTS.md 怎么写？位置、优先级和模板", "url": "https://wildgpt.plus/zh/guides/codex-agents-md-guide/"}, {"@type": "ListItem", "position": 6, "name": "Codex Persistent 模式怎么开？长任务教程", "url": "https://wildgpt.plus/zh/guides/codex-persistent-mode-gpt-6-3-astra/"}, {"@type": "ListItem", "position": 7, "name": "Codex 权限模式怎么选？Ask、Approve for me、Full access", "url": "https://wildgpt.plus/zh/guides/codex-permission-modes-ask-approve-full-access/"}, {"@type": "ListItem", "position": 8, "name": "Codex permission profiles 和沙箱怎么配置？", "url": "https://wildgpt.plus/zh/guides/codex-permission-profiles-sandbox/"}, {"@type": "ListItem", "position": 9, "name": "Codex MCP 怎么配置？codex mcp add 和 config.toml", "url": "https://wildgpt.plus/zh/guides/codex-mcp-server-setup/"}, {"@type": "ListItem", "position": 10, "name": "Cursor、Copilot 和 Codex 怎么选？对比指南", "url": "https://wildgpt.plus/zh/guides/cursor-copilot-codex-comparison/"}, {"@type": "ListItem", "position": 11, "name": "Codex 并行任务防冲突：Worktree 实操", "url": "https://wildgpt.plus/zh/guides/codex-parallel-worktrees-multi-task-workflow/"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Codex 第一次用，应该先装哪个？", "acceptedAnswer": {"@type": "Answer", "text": "习惯命令行就装 CLI，平时在编辑器里写代码就装 VS Code 或 Cursor 的官方扩展，喜欢图形界面就用桌面版。三者登录方式相同。"}}, {"@type": "Question", "name": "Approve for me 会让 Codex 改电脑上的任意文件吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。它只是把越界请求交给自动审核，沙箱范围和 Ask for approval 一样，仍然限制在当前工作区。"}}, {"@type": "Question", "name": "Persistent 模式适合什么任务？", "acceptedAnswer": {"@type": "Answer", "text": "适合大型迁移、长时间调试这类需要连续推进几个小时的任务。它会用掉更多 token，短任务不必开启。"}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/wildgpt-mark.svg" alt="" width="26" height="26">WildGPT <small>// dev cheatsheets</small></a>
+<nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/plans/">套餐选型</a><a href="/codex/" aria-current="page">Codex 上手</a><a href="/errors/">报错速查</a><a href="/workflows/">工作流</a><a href="/guides/">指南卡片</a><a href="https://wildgpt.plus/zh/" rel="noopener">WildGPT 官网</a></nav>
+</div></header>
+<main id="content">
+<nav class="crumbs wrap" aria-label="面包屑"><a href="/">首页</a> / <span>Codex 上手</span></nav>
+<section class="wrap"><p class="kicker" style="margin-top:18px">02 / codex quickstart</p><h1>Codex 快速上手与 IDE / 桌面端实战</h1>
+<p class="lede">按顺序配置，一次只改一件事：先装好并登录，再接编辑器，然后写项目约定、定权限，最后再考虑长任务和并行。</p>
+<div class="quick"><strong>快速结论：</strong>日常写代码用 ChatGPT 账号登录 Codex，使用套餐额度；还没有可用套餐？<a href="https://wildgpt.plus/zh/#plans">在 WildGPT 开通 Plus 或 Pro</a>，Plus ¥139/月起。</div>
+<h2>上手顺序</h2><ol class="steps"><li><strong>选入口</strong>：命令行用 CLI，编辑器里用 VS Code / Cursor 扩展，喜欢图形界面用 Mac / Windows 桌面版。 <a href="https://wildgpt.plus/zh/guides/codex-install-and-sign-in-guide/">Codex 怎么安装和登录？CLI 与桌面版教程</a></li><li><strong>登录</strong>：日常写代码用 ChatGPT 账号登录，消耗套餐额度；API Key 登录按 token 计费，适合脚本和自动化。 <a href="https://wildgpt.plus/zh/guides/codex-api-key-billing/">Codex 用 API Key 计费吗？和订阅登录区别</a></li><li><strong>接入编辑器</strong>：在 VS Code 或 Cursor 安装官方 Codex 扩展，打开侧边栏登录。 <a href="https://wildgpt.plus/zh/guides/codex-vscode-cursor-ide-guide/">VS Code、Cursor 安装 Codex 插件教程</a></li><li><strong>写项目约定</strong>：在仓库根目录放 AGENTS.md，写清测试命令、代码风格和不能动的目录。 <a href="https://wildgpt.plus/zh/guides/codex-agents-md-guide/">Codex AGENTS.md 怎么写？位置、优先级和模板</a></li><li><strong>选权限</strong>：默认从 Ask for approval 或 Approve for me 开始，确认流程稳定后再考虑 Full access。 <a href="https://wildgpt.plus/zh/guides/codex-permission-modes-ask-approve-full-access/">Codex 权限模式怎么选？Ask、Approve for me、Full access</a></li><li><strong>长任务</strong>：大型迁移、长时间调试可开 Persistent 模式，并留意它会用掉更多 token。 <a href="https://wildgpt.plus/zh/guides/codex-persistent-mode-gpt-6-3-astra/">Codex Persistent 模式怎么开？长任务教程</a></li><li><strong>多任务并行</strong>：每个任务一个 Git worktree，避免同时改同一批文件。 <a href="https://wildgpt.plus/zh/guides/codex-parallel-worktrees-multi-task-workflow/">Codex 并行任务防冲突：Worktree 实操</a></li></ol>
+<h2>三种入口怎么选</h2>
+<div class="tablewrap"><table><thead><tr><th>入口</th><th>适合</th><th>特点</th></tr></thead><tbody>
+<tr><td>Codex CLI</td><td>习惯终端、要写脚本或远程开发</td><td>/status 看额度，/persistent 开长任务，适合自动化</td></tr>
+<tr><td>VS Code / Cursor 扩展</td><td>日常在编辑器里写代码</td><td>侧边栏直接对着当前项目改，diff 方便审查</td></tr>
+<tr><td>Mac / Windows 桌面版</td><td>喜欢图形界面、多任务管理</td><td>Settings 里可开启 Persistent mode，注意保持更新</td></tr>
+</tbody></table></div>
+<h2>权限模式对照</h2><div class="tablewrap"><table><thead><tr><th>权限模式</th><th>越界时怎么办</th><th>沙箱范围</th><th>适合</th></tr></thead><tbody>
+<tr><td>Ask for approval</td><td>暂停并询问你</td><td>当前工作区可写</td><td>想自己把关每一步的人</td></tr>
+<tr><td>Approve for me</td><td>交给自动审核，只在可能不安全时询问</td><td>与 Ask for approval 相同</td><td>想少被打断，又不想放开整个电脑</td></tr>
+<tr><td>Full access</td><td>不询问</td><td>取消沙箱限制</td><td>隔离环境里的明确任务</td></tr>
+<tr><td>Custom</td><td>按 config.toml 定义</td><td>按配置</td><td>团队统一权限配置</td></tr>
+</tbody></table></div>
+<p class="note">12 月 17 日起，桌面版中没有自己选过审批设置的用户默认使用 Approve for me；CLI 仍默认由你自己审批。</p>
+<h2>相关精选指南</h2><ul class="list"><li data-search="codex 入门教程大全：安装、登录、权限与排错 按安装、编辑器、项目约定、权限、自动化的顺序配置，不要一上来同时改配置、权限和模型。 codex-getting-started-hub"><a href="https://wildgpt.plus/zh/guides/codex-getting-started-hub/">Codex 入门教程大全：安装、登录、权限与排错</a><p>按安装、编辑器、项目约定、权限、自动化的顺序配置，不要一上来同时改配置、权限和模型。</p></li>
+<li data-search="codex 怎么安装和登录？cli 与桌面版教程 先选入口（cli、ide 插件或桌面版），再安装，最后登录。日常写代码用 chatgpt 账号登录，api key 留给自动化。 codex-install-and-sign-in-guide"><a href="https://wildgpt.plus/zh/guides/codex-install-and-sign-in-guide/">Codex 怎么安装和登录？CLI 与桌面版教程</a><p>先选入口（CLI、IDE 插件或桌面版），再安装，最后登录。日常写代码用 ChatGPT 账号登录，API Key 留给自动化。</p></li>
+<li data-search="vs code、cursor 安装 codex 插件教程 在 vs code 或 cursor 里安装官方 codex 扩展，打开侧边栏登录后，就能对着当前项目改代码。 codex-vscode-cursor-ide-guide"><a href="https://wildgpt.plus/zh/guides/codex-vscode-cursor-ide-guide/">VS Code、Cursor 安装 Codex 插件教程</a><p>在 VS Code 或 Cursor 里安装官方 Codex 扩展，打开侧边栏登录后，就能对着当前项目改代码。</p></li>
+<li data-search="chatgpt windows 桌面版怎么更新？ 桌面版一般会自动更新；没更新上时到 microsoft store 的库里手动检查，装完彻底退出再打开，并在模型列表里确认。 chatgpt-desktop-windows-update-gpt-6-3"><a href="https://wildgpt.plus/zh/guides/chatgpt-desktop-windows-update-gpt-6-3/">ChatGPT Windows 桌面版怎么更新？</a><p>桌面版一般会自动更新；没更新上时到 Microsoft Store 的库里手动检查，装完彻底退出再打开，并在模型列表里确认。</p></li>
+<li data-search="codex agents.md 怎么写？位置、优先级和模板 把「先跑测试、别乱加依赖」这类固定要求写进 agents.md，codex 每次开工前都会先读，不用反复交代。 codex-agents-md-guide"><a href="https://wildgpt.plus/zh/guides/codex-agents-md-guide/">Codex AGENTS.md 怎么写？位置、优先级和模板</a><p>把「先跑测试、别乱加依赖」这类固定要求写进 AGENTS.md，Codex 每次开工前都会先读，不用反复交代。</p></li>
+<li data-search="codex persistent 模式怎么开？长任务教程 persistent 模式让 gpt-6.3 astra 在一个任务上连续推进数小时。桌面版 settings → general 打开后选模型，再点推理滑块旁的 ∞。 codex-persistent-mode-gpt-6-3-astra"><a href="https://wildgpt.plus/zh/guides/codex-persistent-mode-gpt-6-3-astra/">Codex Persistent 模式怎么开？长任务教程</a><p>Persistent 模式让 GPT-6.3 Astra 在一个任务上连续推进数小时。桌面版 Settings → General 打开后选模型，再点推理滑块旁的 ∞。</p></li>
+<li data-search="codex 权限模式怎么选？ask、approve for me、full access approve for me 只是把越界请求交给自动审核，沙箱范围和 ask for approval 一样；full access 才会取消沙箱和审批。 codex-permission-modes-ask-approve-full-access"><a href="https://wildgpt.plus/zh/guides/codex-permission-modes-ask-approve-full-access/">Codex 权限模式怎么选？Ask、Approve for me、Full access</a><p>Approve for me 只是把越界请求交给自动审核，沙箱范围和 Ask for approval 一样；Full access 才会取消沙箱和审批。</p></li>
+<li data-search="codex permission profiles 和沙箱怎么配置？ 新的 permission profiles 和旧的 sandbox_mode 不能同时写进 config.toml，先分清沙箱边界和审批策略再改。 codex-permission-profiles-sandbox"><a href="https://wildgpt.plus/zh/guides/codex-permission-profiles-sandbox/">Codex permission profiles 和沙箱怎么配置？</a><p>新的 permission profiles 和旧的 sandbox_mode 不能同时写进 config.toml，先分清沙箱边界和审批策略再改。</p></li>
+<li data-search="codex mcp 怎么配置？codex mcp add 和 config.toml 用 codex mcp add 或 config.toml 接入 mcp 后，cli、桌面版和 ide 插件共用同一份配置。 codex-mcp-server-setup"><a href="https://wildgpt.plus/zh/guides/codex-mcp-server-setup/">Codex MCP 怎么配置？codex mcp add 和 config.toml</a><p>用 codex mcp add 或 config.toml 接入 MCP 后，CLI、桌面版和 IDE 插件共用同一份配置。</p></li>
+<li data-search="cursor、copilot 和 codex 怎么选？对比指南 三者不是互斥选项：先看你主要在哪写代码、账单记在哪里，再决定用编辑器自带能力、copilot，还是加装官方 codex 扩展。 cursor-copilot-codex-comparison"><a href="https://wildgpt.plus/zh/guides/cursor-copilot-codex-comparison/">Cursor、Copilot 和 Codex 怎么选？对比指南</a><p>三者不是互斥选项：先看你主要在哪写代码、账单记在哪里，再决定用编辑器自带能力、Copilot，还是加装官方 Codex 扩展。</p></li>
+<li data-search="codex 并行任务防冲突：worktree 实操 同一目录同时跑两个任务容易互相覆盖。给每个任务单独开一个 git worktree，完成后再分别审查合并。 codex-parallel-worktrees-multi-task-workflow"><a href="https://wildgpt.plus/zh/guides/codex-parallel-worktrees-multi-task-workflow/">Codex 并行任务防冲突：Worktree 实操</a><p>同一目录同时跑两个任务容易互相覆盖。给每个任务单独开一个 Git worktree，完成后再分别审查合并。</p></li></ul>
+<h2>常见问题</h2><details><summary>Codex 第一次用，应该先装哪个？</summary><p>习惯命令行就装 CLI，平时在编辑器里写代码就装 VS Code 或 Cursor 的官方扩展，喜欢图形界面就用桌面版。三者登录方式相同。</p></details>
+<details><summary>Approve for me 会让 Codex 改电脑上的任意文件吗？</summary><p>不会。它只是把越界请求交给自动审核，沙箱范围和 Ask for approval 一样，仍然限制在当前工作区。</p></details>
+<details><summary>Persistent 模式适合什么任务？</summary><p>适合大型迁移、长时间调试这类需要连续推进几个小时的任务。它会用掉更多 token，短任务不必开启。</p></details>
+</section><section class="wrap"><div class="cta">
+<h2>开通 Plus 或 Pro，用 ChatGPT 套餐额度使用 Codex</h2>
+<ul><li>ChatGPT Go ¥69/月，Plus ¥139/月，Plus 年卡 ¥1599</li><li>Pro 100 ¥699/月，Pro 200 ¥1279/月，Pro 500 ¥3259/月</li><li>支付宝、微信付款，直充本人账户，进度随时可查，订阅期内有售后质保</li></ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/#plans">查看 WildGPT 套餐与实时价格</a><a class="btn" href="https://wildgpt.plus/zh/guides/">浏览 WildGPT 全部指南</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="cols"><a href="https://wildgpt.plus/zh/">WildGPT 官网</a><a href="https://wildgpt.plus/zh/#plans">套餐与实时价格</a><a href="https://wildgpt.plus/zh/guides/">全部使用指南</a><a href="/cheatsheets/plans-matrix.md">Markdown 速查表</a><a href="https://github.com/wildgpt-plus/wildgpt-plus.github.io">GitHub 仓库</a></div>
+<p>本站是 <a href="https://wildgpt.plus/zh/">WildGPT</a> 的 ChatGPT 与 Codex 开发者速查与排错精选，按场景重新整理对照表和排查顺序，完整步骤以官网指南为准。套餐价格更新于 2026-12-29。</p>
+</div></footer>
+</body>
+</html>

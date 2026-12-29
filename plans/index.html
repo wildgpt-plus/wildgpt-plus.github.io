@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT 套餐与 Codex 额度选型速查表</title>
+<meta name="description" content="ChatGPT Go、Plus、年卡和 Pro 100、Pro 200、Pro 500 价格对照，结合画图、GPT-6.3 用量和 Codex 额度消耗，帮你判断该选哪一档套餐。">
+<link rel="canonical" href="https://wildgpt-plus.github.io/plans/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="WildGPT 开发者速查站">
+<meta property="og:title" content="ChatGPT 套餐与 Codex 额度选型速查表">
+<meta property="og:description" content="ChatGPT Go、Plus、年卡和 Pro 100、Pro 200、Pro 500 价格对照，结合画图、GPT-6.3 用量和 Codex 额度消耗，帮你判断该选哪一档套餐。">
+<meta property="og:url" content="https://wildgpt-plus.github.io/plans/">
+<meta property="og:image" content="https://wildgpt-plus.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/cheatsheet.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "ChatGPT 套餐与 Codex 额度选型速查表", "description": "ChatGPT Go、Plus、年卡和 Pro 100、Pro 200、Pro 500 价格对照，结合画图、GPT-6.3 用量和 Codex 额度消耗，帮你判断该选哪一档套餐。", "url": "https://wildgpt-plus.github.io/plans/", "inLanguage": "zh-CN", "dateModified": "2026-12-29", "isPartOf": {"@type": "WebSite", "name": "WildGPT 开发者速查站", "url": "https://wildgpt-plus.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ChatGPT Go 和 Plus 区别：画图额度怎么选", "url": "https://wildgpt.plus/zh/guides/chatgpt-go-vs-plus-images-2-6/"}, {"@type": "ListItem", "position": 2, "name": "ChatGPT Plus 额度够用吗？GPT-6.3 用量详解", "url": "https://wildgpt.plus/zh/guides/chatgpt-plus-gpt-6-3-astra-usage/"}, {"@type": "ListItem", "position": 3, "name": "ChatGPT Pro 送的 API 额度能用在 Codex 吗", "url": "https://wildgpt.plus/zh/guides/chatgpt-pro-api-credits-codex/"}, {"@type": "ListItem", "position": 4, "name": "Codex 剩余额度怎么看？/status 与省额技巧", "url": "https://wildgpt.plus/zh/guides/codex-usage-remaining-check/"}, {"@type": "ListItem", "position": 5, "name": "Codex 用 API Key 计费吗？和订阅登录区别", "url": "https://wildgpt.plus/zh/guides/codex-api-key-billing/"}, {"@type": "ListItem", "position": 6, "name": "Codex 额度按 Token 怎么算？缓存与模型分工", "url": "https://wildgpt.plus/zh/guides/codex-pro-token-estimation-model-routing-guide/"}, {"@type": "ListItem", "position": 7, "name": "ChatGPT Chat 和 Work 合并了？区别与额度", "url": "https://wildgpt.plus/zh/guides/chatgpt-chat-work-tabs-merge/"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Plus 年卡划算吗？", "acceptedAnswer": {"@type": "Answer", "text": "如果你确定会连续使用 Plus 一年，年卡 ¥1599 比按月续费更省心；还在试用阶段，先按月开 Plus ¥139/月。"}}, {"@type": "Question", "name": "Pro 100、Pro 200、Pro 500 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "三档都是 ChatGPT Pro，区别在用量档位。Codex 用量越大、Persistent 长任务越多，越适合更高档位。"}}, {"@type": "Question", "name": "Codex 会另外收费吗？", "acceptedAnswer": {"@type": "Answer", "text": "用 ChatGPT 账号登录 Codex 时使用套餐包含的额度；用 API Key 登录则按 token 计费。详见 Codex 计费方式。"}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/wildgpt-mark.svg" alt="" width="26" height="26">WildGPT <small>// dev cheatsheets</small></a>
+<nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/plans/" aria-current="page">套餐选型</a><a href="/codex/">Codex 上手</a><a href="/errors/">报错速查</a><a href="/workflows/">工作流</a><a href="/guides/">指南卡片</a><a href="https://wildgpt.plus/zh/" rel="noopener">WildGPT 官网</a></nav>
+</div></header>
+<main id="content">
+<nav class="crumbs wrap" aria-label="面包屑"><a href="/">首页</a> / <span>套餐选型</span></nav>
+<section class="wrap"><p class="kicker" style="margin-top:18px">01 / plans &amp; quota</p><h1>ChatGPT 套餐与 Codex 额度选型速查</h1>
+<p class="lede">先看用途，再看用量。下面按价格、适合人群和 Codex 额度消耗，把 Go、Plus、年卡和三档 Pro 放在一张表里对比。</p>
+<div class="quick"><strong>快速结论：</strong>偶尔用选 Go ¥69/月；日常写作、做图和 Codex 选 Plus ¥139/月；Plus 经常触顶选 Pro 100 ¥699/月起。<a href="https://wildgpt.plus/zh/#plans">在 WildGPT 查看实时价格</a>，进度随时可查，订阅期内有售后质保。</div>
+<h2>价格与适用场景</h2><div class="tablewrap"><table>
+<thead><tr><th>套餐</th><th>WildGPT 价格</th><th>适合谁</th><th>选型要点</th></tr></thead>
+<tbody>
+<tr><td>ChatGPT Go</td><td class="price">¥69/月</td><td>日常问答、写作，偶尔做图</td><td>能用 Images 2.6 出图，但没有「先思考再出图」</td></tr>
+<tr><td>ChatGPT Plus</td><td class="price">¥139/月</td><td>经常写作、做图，开始用 Codex 写代码</td><td>支持先思考再出图；GPT-6.3 Astra 每 5 小时参考约 18–150 条</td></tr>
+<tr><td>ChatGPT Plus 年卡</td><td class="price">¥1599/年</td><td>确定长期使用 Plus 的用户</td><td>一次开通一年，适合不想每月续费的人</td></tr>
+<tr><td>ChatGPT Pro 100</td><td class="price">¥699/月</td><td>Plus 额度经常不够、Codex 用量较大</td><td>Pro 目前没有 5 小时限制，入门档 Pro</td></tr>
+<tr><td>ChatGPT Pro 200</td><td class="price">¥1279/月</td><td>每天长时间跑 Codex、多任务并行</td><td>用量档位高于 Pro 100</td></tr>
+<tr><td>ChatGPT Pro 500</td><td class="price">¥3259/月</td><td>重度开发、长时间 Persistent 任务</td><td>最高用量档位</td></tr>
+</tbody></table></div>
+<p class="note">价格来自 <a href="https://wildgpt.plus/zh/#plans">WildGPT 套餐页</a>，核对日期 2026-12-29，以官网实时价格为准。</p>
+<h2>按使用强度做决定</h2>
+<div class="tablewrap"><table><thead><tr><th>你的情况</th><th>建议套餐</th><th>原因</th></tr></thead><tbody>
+<tr><td>偶尔问答、翻译、做头像或配图</td><td>Go</td><td>基础功能够用，价格最低</td></tr>
+<tr><td>经常写带字海报、商品图，或开始用 Codex</td><td>Plus</td><td>支持先思考再出图，Codex 可用套餐额度</td></tr>
+<tr><td>长期稳定使用 Plus</td><td>Plus 年卡</td><td>一次开通一年，不用每月续费</td></tr>
+<tr><td>Plus 每 5 小时额度经常用完</td><td>Pro 100</td><td>Pro 目前没有 5 小时限制</td></tr>
+<tr><td>每天长时间跑 Codex、多任务并行</td><td>Pro 200 / Pro 500</td><td>更高用量档位，适合重度开发</td></tr>
+</tbody></table></div>
+<h2>Codex 额度怎么算</h2>
+<ul class="list">
+<li><strong>登录方式决定扣哪本账</strong><p>ChatGPT 账号登录用套餐额度；API Key 登录按 token 从 API 余额扣。</p></li>
+<li><strong>缓存命中影响很大</strong><p>同样的上下文，命中缓存的输入比未缓存输入便宜得多，长会话里重复的前缀越多越省。</p></li>
+<li><strong>留意 272K 长上下文阈值和 Fast 模式</strong><p>单次输入超过 272K 会进入长上下文费率，Fast 模式费率翻倍。</p></li>
+<li><strong>随时查看剩余额度</strong><p>终端输入 /status，或到网页 Usage 页看 5 小时和每周额度的重置时间。</p></li>
+</ul>
+<h2>相关精选指南</h2><ul class="list"><li data-search="chatgpt go 和 plus 区别：画图额度怎么选 偶尔做头像、配图选 go；要做带字海报、商品图或成批出图选 plus。「先思考再出图」只给 plus 及以上。 chatgpt-go-vs-plus-images-2-6"><a href="https://wildgpt.plus/zh/guides/chatgpt-go-vs-plus-images-2-6/">ChatGPT Go 和 Plus 区别：画图额度怎么选</a><p>偶尔做头像、配图选 Go；要做带字海报、商品图或成批出图选 Plus。「先思考再出图」只给 Plus 及以上。</p></li>
+<li data-search="chatgpt plus 额度够用吗？gpt-6.3 用量详解 「3 倍用量」是 gpt-6.3 astra 对比 6.2 astra 的包含用量，不是套餐总额度翻倍。plus 每 5 小时参考约 18–150 条，pro 目前没有 5 小时限制。 chatgpt-plus-gpt-6-3-astra-usage"><a href="https://wildgpt.plus/zh/guides/chatgpt-plus-gpt-6-3-astra-usage/">ChatGPT Plus 额度够用吗？GPT-6.3 用量详解</a><p>「3 倍用量」是 GPT-6.3 Astra 对比 6.2 Astra 的包含用量，不是套餐总额度翻倍。Plus 每 5 小时参考约 18–150 条，Pro 目前没有 5 小时限制。</p></li>
+<li data-search="chatgpt pro 送的 api 额度能用在 codex 吗 codex 用的是 chatgpt 订阅额度，pro 附带的 api 额度留给自己的应用和脚本，两本账分开算。 chatgpt-pro-api-credits-codex"><a href="https://wildgpt.plus/zh/guides/chatgpt-pro-api-credits-codex/">ChatGPT Pro 送的 API 额度能用在 Codex 吗</a><p>Codex 用的是 ChatGPT 订阅额度，Pro 附带的 API 额度留给自己的应用和脚本，两本账分开算。</p></li>
+<li data-search="codex 剩余额度怎么看？/status 与省额技巧 终端里输入 /status 随手看剩余额度，状态栏可以常驻显示，网页 usage 页能看到 5 小时和每周额度的重置时间。 codex-usage-remaining-check"><a href="https://wildgpt.plus/zh/guides/codex-usage-remaining-check/">Codex 剩余额度怎么看？/status 与省额技巧</a><p>终端里输入 /status 随手看剩余额度，状态栏可以常驻显示，网页 Usage 页能看到 5 小时和每周额度的重置时间。</p></li>
+<li data-search="codex 用 api key 计费吗？和订阅登录区别 同一个 codex，用 chatgpt 账号登录扣套餐额度，用 api key 登录按 token 从 api 平台余额里扣。日常写代码优先账号登录。 codex-api-key-billing"><a href="https://wildgpt.plus/zh/guides/codex-api-key-billing/">Codex 用 API Key 计费吗？和订阅登录区别</a><p>同一个 Codex，用 ChatGPT 账号登录扣套餐额度，用 API Key 登录按 token 从 API 平台余额里扣。日常写代码优先账号登录。</p></li>
+<li data-search="codex 额度按 token 怎么算？缓存与模型分工 别只看总 token：缓存输入和未缓存输入差价很大，单次输入超过 272k 会进入长上下文费率，fast 模式费率翻倍。 codex-pro-token-estimation-model-routing-guide"><a href="https://wildgpt.plus/zh/guides/codex-pro-token-estimation-model-routing-guide/">Codex 额度按 Token 怎么算？缓存与模型分工</a><p>别只看总 token：缓存输入和未缓存输入差价很大，单次输入超过 272K 会进入长上下文费率，Fast 模式费率翻倍。</p></li>
+<li data-search="chatgpt chat 和 work 合并了？区别与额度 12 月 14 日起 chat 和 work 合并成一个对话，模型没变，只是不用再切标签；额度在 settings → usage 查看。 chatgpt-chat-work-tabs-merge"><a href="https://wildgpt.plus/zh/guides/chatgpt-chat-work-tabs-merge/">ChatGPT Chat 和 Work 合并了？区别与额度</a><p>12 月 14 日起 Chat 和 Work 合并成一个对话，模型没变，只是不用再切标签；额度在 Settings → Usage 查看。</p></li></ul>
+<h2>常见问题</h2><details><summary>Plus 年卡划算吗？</summary><p>如果你确定会连续使用 Plus 一年，年卡 ¥1599 比按月续费更省心；还在试用阶段，先按月开 Plus ¥139/月。</p></details>
+<details><summary>Pro 100、Pro 200、Pro 500 有什么区别？</summary><p>三档都是 ChatGPT Pro，区别在用量档位。Codex 用量越大、Persistent 长任务越多，越适合更高档位。</p></details>
+<details><summary>Codex 会另外收费吗？</summary><p>用 ChatGPT 账号登录 Codex 时使用套餐包含的额度；用 API Key 登录则按 token 计费。详见 <a href="https://wildgpt.plus/zh/guides/codex-api-key-billing/">Codex 计费方式</a>。</p></details>
+</section><section class="wrap"><div class="cta">
+<h2>选好套餐后，直接在 WildGPT 开通</h2>
+<ul><li>ChatGPT Go ¥69/月，Plus ¥139/月，Plus 年卡 ¥1599</li><li>Pro 100 ¥699/月，Pro 200 ¥1279/月，Pro 500 ¥3259/月</li><li>支付宝、微信付款，直充本人账户，进度随时可查，订阅期内有售后质保</li></ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/#plans">查看 WildGPT 套餐与实时价格</a><a class="btn" href="https://wildgpt.plus/zh/guides/">浏览 WildGPT 全部指南</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="cols"><a href="https://wildgpt.plus/zh/">WildGPT 官网</a><a href="https://wildgpt.plus/zh/#plans">套餐与实时价格</a><a href="https://wildgpt.plus/zh/guides/">全部使用指南</a><a href="/cheatsheets/plans-matrix.md">Markdown 速查表</a><a href="https://github.com/wildgpt-plus/wildgpt-plus.github.io">GitHub 仓库</a></div>
+<p>本站是 <a href="https://wildgpt.plus/zh/">WildGPT</a> 的 ChatGPT 与 Codex 开发者速查与排错精选，按场景重新整理对照表和排查顺序，完整步骤以官网指南为准。套餐价格更新于 2026-12-29。</p>
+</div></footer>
+</body>
+</html>
