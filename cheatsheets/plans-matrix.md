@@ -24,6 +24,7 @@
 - [ChatGPT Go 和 Plus 区别：价格额度怎么选](https://wildgpt.plus/zh/guides/chatgpt-go-vs-plus-images-2-6/)
 - [ChatGPT Plus 多少钱？Go、Pro 价格对比](https://wildgpt.plus/zh/guides/chatgpt-plus-monthly-cost-go-pro-guide/)
 - [ChatGPT Plus 和 Pro 区别：价格用量对照](https://wildgpt.plus/zh/guides/chatgpt-plus-vs-pro-usage-price-choice/)
+- [ChatGPT Plus 升级 Pro：按付款渠道选升档方式](https://wildgpt.plus/zh/guides/chatgpt-plus-upgrade-pro-billing-channel-guide/)
 - [ChatGPT Plus 额度够用吗？GPT-6.3 用量详解](https://wildgpt.plus/zh/guides/chatgpt-plus-gpt-6-3-astra-usage/)
 - [ChatGPT Pro 送的 API 额度能用在 Codex 吗](https://wildgpt.plus/zh/guides/chatgpt-pro-api-credits-codex/)
 - [Codex 用 API Key 计费吗？和订阅登录区别](https://wildgpt.plus/zh/guides/codex-api-key-billing/)
