@@ -2,7 +2,7 @@
 
 在线站点：<https://wildgpt-plus.github.io/>
 
-这是 [WildGPT](https://wildgpt.plus/zh/) 的开发者速查站。它不是官网文章的逐篇摘要，而是从 WildGPT 指南中精选 35 篇高搜索意图的内容，按开发者实际遇到的场景重新整理成对照表、上手顺序和报错索引。
+这是 [WildGPT](https://wildgpt.plus/zh/)（ChatGPT Pro / Codex 额度与套餐决策站）的开发者速查站。实时报价与工具直达：[Pro 100/200/500 实时对照中心](https://wildgpt.plus/zh/pro-compare/) · [Codex 额度重置与套餐估算器](https://wildgpt.plus/zh/codex-quota/) · [实时 prices.json](https://wildgpt.plus/prices.json)。它不是官网文章的逐篇摘要，而是从 WildGPT 指南中精选 35 篇高搜索意图的内容，按开发者实际遇到的场景重新整理成对照表、上手顺序和报错索引。
 
 ## 四个速查分区
 
