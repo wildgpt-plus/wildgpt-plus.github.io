@@ -17,6 +17,11 @@
 
 ## 近期精选更新
 
+- [GPT-6.3 Astra 感觉变笨怎么办？先查档位再改提示词](https://wildgpt.plus/zh/guides/gpt-6-3-astra-feels-worse-prompt-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/gpt-6-3-astra-feels-worse-prompt-guide/)）
+- [Codex 需要开 TUN 模式吗？频繁重新连接怎么排查](https://wildgpt.plus/zh/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/)（[速查卡片](https://wildgpt-plus.github.io/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/)）
+- [ChatGPT Skydive 桌面声控怎么用？语音操作电脑速查](https://wildgpt.plus/zh/guides/chatgpt-skydive-voice-desktop-control-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-skydive-voice-desktop-control-guide/)）
+- [ChatGPT Dots 日常怎么用？Plus 额度怎么算](https://wildgpt.plus/zh/guides/chatgpt-dots-plus-worldwide-setup/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-dots-plus-worldwide-setup/)）
+
 - [ChatGPT Plus 多少钱？Go、Pro 价格对比](https://wildgpt.plus/zh/guides/chatgpt-plus-monthly-cost-go-pro-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-plus-monthly-cost-go-pro-guide/)）
 - [ChatGPT Plus 和 Pro 区别：价格用量对照](https://wildgpt.plus/zh/guides/chatgpt-plus-vs-pro-usage-price-choice/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-plus-vs-pro-usage-price-choice/)）
 - [ChatGPT Plus 升级 Pro：按付款渠道选升档方式](https://wildgpt.plus/zh/guides/chatgpt-plus-upgrade-pro-billing-channel-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-plus-upgrade-pro-billing-channel-guide/)）

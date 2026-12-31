@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPT-6.3 Astra 感觉变笨怎么办？先查档位再改提示词</title>
+<meta name="description" content="输出变浅时，先确认模型和推理档位，再把一句话需求拆成目标、验收标准和复核步骤。">
+<link rel="canonical" href="https://wildgpt-plus.github.io/guides/gpt-6-3-astra-feels-worse-prompt-guide/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="WildGPT 开发者速查站">
+<meta property="og:title" content="GPT-6.3 Astra 感觉变笨怎么办？先查档位再改提示词">
+<meta property="og:description" content="输出变浅时，先确认模型和推理档位，再把一句话需求拆成目标、验收标准和复核步骤。">
+<meta property="og:url" content="https://wildgpt-plus.github.io/guides/gpt-6-3-astra-feels-worse-prompt-guide/">
+<meta property="og:image" content="https://wildgpt-plus.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/cheatsheet.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "GPT-6.3 Astra 感觉变笨怎么办？先查档位再改提示词", "description": "输出变浅时，先确认模型和推理档位，再把一句话需求拆成目标、验收标准和复核步骤。", "url": "https://wildgpt-plus.github.io/guides/gpt-6-3-astra-feels-worse-prompt-guide/", "inLanguage": "zh-CN", "isPartOf": {"@type": "WebSite", "name": "WildGPT 开发者速查站", "url": "https://wildgpt-plus.github.io/"}, "relatedLink": "https://wildgpt.plus/zh/guides/gpt-6-3-astra-feels-worse-prompt-guide/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/wildgpt-mark.svg" alt="" width="26" height="26">WildGPT <small>// dev cheatsheets</small></a>
+<nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/plans/">套餐选型</a><a href="/codex/">Codex 上手</a><a href="/errors/">报错速查</a><a href="/workflows/">工作流</a><a href="/guides/">指南卡片</a><a href="https://wildgpt.plus/zh/" rel="noopener">WildGPT 官网</a></nav>
+</div></header>
+<main id="content">
+<nav class="crumbs wrap" aria-label="面包屑"><a href="/">首页</a> / <a href="/guides/">指南卡片</a> / <span>GPT-6.3 Astra 感觉变笨怎么办？先查档位再改提示词</span></nav>
+<section class="wrap"><p class="kicker" style="margin-top:18px">card / GPT-6.3 工作流</p><h1>GPT-6.3 Astra 感觉变笨怎么办？先查档位再改提示词</h1>
+<div class="quick"><strong>一句话要点：</strong>九成不是模型退步，而是推理档位偏低、需求只写了一句话，或指望一轮直接出终稿。先核对档位，再按复述目标、拆验收标准、记录决策、多轮复核来写。</div>
+<p>这张速查卡片属于「<a href="/workflows/">GPT-6.3 工作流速查</a>」。完整步骤和最新规则请阅读 <a href="https://wildgpt.plus/zh/guides/gpt-6-3-astra-feels-worse-prompt-guide/">WildGPT 官网原文</a>。</p>
+<h2>4 步提示词框架</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>步骤</th><th>怎么写</th><th>为什么有用</th></tr></thead>
+<tbody>
+<tr><td>复述目标</td><td>先让模型说出目标、边界和不要做什么</td><td>避免一上来就按模糊需求开工</td></tr><tr><td>拆验收标准</td><td>分别写清界面、逻辑和怎样算完成</td><td>结果可以逐条对照，而不是凭感觉</td></tr><tr><td>记录决策</td><td>要求列出自行拍板的取舍和没选的方案</td><td>方便发现被删掉的功能或敷衍兜底</td></tr><tr><td>差距复核</td><td>初稿后再对照标准找短板，必要时新开对话审查</td><td>比单轮闲聊更容易把质量拉上来</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>日常写代码可从 medium 推理档位起步，复杂架构再提高档位。</li><li>长任务不要把所有历史都堆在同一个对话里。</li><li>完整示例见官网原文。</li>
+</ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/guides/gpt-6-3-astra-feels-worse-prompt-guide/">阅读完整指南</a><a class="btn" href="/workflows/">返回专题速查</a></div>
+<h2>同一专题的精选指南</h2>
+<ul class="list"><li><a href="https://wildgpt.plus/zh/guides/gpt-6-3-astra-reasoning-effort-coding-cost-guide/">GPT-6.3 Astra 推理档位怎么选</a></li><li><a href="https://wildgpt.plus/zh/guides/codex-gpt-6-3-prompt-time-effort/">Codex 提示词怎么写</a></li><li><a href="https://wildgpt.plus/zh/guides/chatgpt-plus-gpt-6-3-astra-usage/">ChatGPT Plus 上用好 GPT-6.3 Astra</a></li></ul>
+</section><section class="wrap"><div class="cta">
+<h2>需要开通或升级 ChatGPT 套餐？</h2>
+<ul><li>ChatGPT Go ¥69/月，Plus ¥139/月，Pro 100 ¥699/月起</li><li>Pro 200 ¥1279/月，Pro 500 ¥3299/月</li><li>支付宝、微信付款，开通到本人账户，进度随时可查，订阅期内有售后质保</li></ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/#plans">查看 WildGPT 套餐与实时价格</a><a class="btn" href="https://wildgpt.plus/zh/guides/">浏览 WildGPT 全部指南</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="cols"><a href="https://wildgpt.plus/zh/">WildGPT 官网</a><a href="https://wildgpt.plus/zh/#plans">套餐与实时价格</a><a href="https://wildgpt.plus/zh/guides/">全部使用指南</a><a href="/cheatsheets/plans-matrix.md">Markdown 速查表</a><a href="https://github.com/wildgpt-plus/wildgpt-plus.github.io">GitHub 仓库</a></div>
+<p>本站是 <a href="https://wildgpt.plus/zh/">WildGPT</a> 的 ChatGPT 与 Codex 开发者速查与排错精选，按场景重新整理对照表和排查顺序，完整步骤以官网指南为准。套餐价格更新于 2026-12-31。</p>
+</div></footer>
+</body>
+</html>

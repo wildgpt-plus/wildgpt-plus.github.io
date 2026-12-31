@@ -26,5 +26,7 @@
 - [GPT-6.3 Astra 推理档位怎么选？](https://wildgpt.plus/zh/guides/gpt-6-3-astra-reasoning-effort-coding-cost-guide/)
 - [Codex 提示词怎么写？GPT-6.3 时间要求、推理强度和完成标准](https://wildgpt.plus/zh/guides/codex-gpt-6-3-prompt-time-effort/)
 - [ChatGPT Work 提示词：做表格和幻灯片的 3 个模板](https://wildgpt.plus/zh/guides/chatgpt-work-prompts-spreadsheet-slides/)
+- [GPT-6.3 Astra 感觉变笨怎么办？提示词提效](https://wildgpt.plus/zh/guides/gpt-6-3-astra-feels-worse-prompt-guide/)
+- [ChatGPT Skydive 桌面声控怎么用](https://wildgpt.plus/zh/guides/chatgpt-skydive-voice-desktop-control-guide/)
 
 在线版：[GPT-6.3 工作流精选](https://wildgpt-plus.github.io/workflows/) · [WildGPT 全部指南](https://wildgpt.plus/zh/guides/)

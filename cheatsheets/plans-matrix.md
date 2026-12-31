@@ -33,3 +33,4 @@
 - [ChatGPT Chat 和 Work 合并了？区别与额度](https://wildgpt.plus/zh/guides/chatgpt-chat-work-tabs-merge/)
 
 在线版：[套餐与额度选型速查](https://wildgpt-plus.github.io/plans/) · [WildGPT 官网](https://wildgpt.plus/zh/)
+- [ChatGPT Dots 日常怎么用？Plus 额度怎么算](https://wildgpt.plus/zh/guides/chatgpt-dots-plus-worldwide-setup/)

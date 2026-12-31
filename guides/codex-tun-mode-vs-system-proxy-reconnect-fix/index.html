@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 需要开 TUN 模式吗？频繁重新连接怎么排查</title>
+<meta name="description" content="Codex 并不必须开 TUN。开了 TUN 反而频繁重新连接时，先查 fake-ip 冲突，再改用系统代理或环境变量代理。">
+<link rel="canonical" href="https://wildgpt-plus.github.io/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="WildGPT 开发者速查站">
+<meta property="og:title" content="Codex 需要开 TUN 模式吗？频繁重新连接怎么排查">
+<meta property="og:description" content="Codex 并不必须开 TUN。开了 TUN 反而频繁重新连接时，先查 fake-ip 冲突，再改用系统代理或环境变量代理。">
+<meta property="og:url" content="https://wildgpt-plus.github.io/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/">
+<meta property="og:image" content="https://wildgpt-plus.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/cheatsheet.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Codex 需要开 TUN 模式吗？频繁重新连接怎么排查", "description": "Codex 并不必须开 TUN。开了 TUN 反而频繁重新连接时，先查 fake-ip 冲突，再改用系统代理或环境变量代理。", "url": "https://wildgpt-plus.github.io/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/", "inLanguage": "zh-CN", "isPartOf": {"@type": "WebSite", "name": "WildGPT 开发者速查站", "url": "https://wildgpt-plus.github.io/"}, "relatedLink": "https://wildgpt.plus/zh/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/wildgpt-mark.svg" alt="" width="26" height="26">WildGPT <small>// dev cheatsheets</small></a>
+<nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/plans/">套餐选型</a><a href="/codex/">Codex 上手</a><a href="/errors/">报错速查</a><a href="/workflows/">工作流</a><a href="/guides/">指南卡片</a><a href="https://wildgpt.plus/zh/" rel="noopener">WildGPT 官网</a></nav>
+</div></header>
+<main id="content">
+<nav class="crumbs wrap" aria-label="面包屑"><a href="/">首页</a> / <a href="/guides/">指南卡片</a> / <span>Codex 需要开 TUN 模式吗？频繁重新连接怎么排查</span></nav>
+<section class="wrap"><p class="kicker" style="margin-top:18px">card / 高频报错</p><h1>Codex 需要开 TUN 模式吗？频繁重新连接怎么排查</h1>
+<div class="quick"><strong>一句话要点：</strong>Codex CLI 和桌面端默认不必强开 TUN。若开启 TUN 后频繁提示正在重新连接，或微信等本地软件也受影响，优先关掉 TUN，桌面端改用系统代理，CLI 单独配置 HTTP_PROXY / HTTPS_PROXY。</div>
+<p>这张速查卡片属于「<a href="/errors/">高频报错速查</a>」。完整步骤和最新规则请阅读 <a href="https://wildgpt.plus/zh/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/">WildGPT 官网原文</a>。</p>
+<h2>三种更稳的代理配法</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>场景</th><th>建议</th><th>注意</th></tr></thead>
+<tbody>
+<tr><td>Codex 桌面端</td><td>使用常规系统代理</td><td>让 OpenAI 相关域名走稳定线路，本地软件直连</td></tr><tr><td>Codex CLI</td><td>只给终端设置 HTTP_PROXY 和 HTTPS_PROXY</td><td>端口换成代理软件实际监听的 HTTP 端口</td></tr><tr><td>只想影响 Codex</td><td>写成一条 alias</td><td>不改系统里其他应用的网络</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>TUN 搭配 fake-ip 时，休眠唤醒或网络切换后更容易间歇断开。</li><li>流式输出卡住时，先排除链路抖动，再判断是不是模型本身的问题。</li><li>完整排查清单见官网原文。</li>
+</ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/">阅读完整指南</a><a class="btn" href="/errors/">返回专题速查</a></div>
+<h2>同一专题的精选指南</h2>
+<ul class="list"><li><a href="https://wildgpt.plus/zh/guides/codex-cli-0-167-proxy-for-china/">Codex CLI 系统代理怎么开</a></li><li><a href="https://wildgpt.plus/zh/guides/codex-websocket-streaming-blocked-fix/">Codex WebSocket 流式连接受阻</a></li><li><a href="https://wildgpt.plus/zh/guides/codex-network-traffic-slow-connection/">Codex 网络慢与连接异常排查</a></li></ul>
+</section><section class="wrap"><div class="cta">
+<h2>需要开通或升级 ChatGPT 套餐？</h2>
+<ul><li>ChatGPT Go ¥69/月，Plus ¥139/月，Pro 100 ¥699/月起</li><li>Pro 200 ¥1279/月，Pro 500 ¥3299/月</li><li>支付宝、微信付款，开通到本人账户，进度随时可查，订阅期内有售后质保</li></ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/#plans">查看 WildGPT 套餐与实时价格</a><a class="btn" href="https://wildgpt.plus/zh/guides/">浏览 WildGPT 全部指南</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="cols"><a href="https://wildgpt.plus/zh/">WildGPT 官网</a><a href="https://wildgpt.plus/zh/#plans">套餐与实时价格</a><a href="https://wildgpt.plus/zh/guides/">全部使用指南</a><a href="/cheatsheets/plans-matrix.md">Markdown 速查表</a><a href="https://github.com/wildgpt-plus/wildgpt-plus.github.io">GitHub 仓库</a></div>
+<p>本站是 <a href="https://wildgpt.plus/zh/">WildGPT</a> 的 ChatGPT 与 Codex 开发者速查与排错精选，按场景重新整理对照表和排查顺序，完整步骤以官网指南为准。套餐价格更新于 2026-12-31。</p>
+</div></footer>
+</body>
+</html>
