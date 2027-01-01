@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 应用关闭分析仍上传 Git diff？自查与 .env 防护速查</title>
+<meta name="description" content="OpenAI 证实 Codex 桌面端曾出现关闭分析仍上传本地 Git diff 的缺陷，一页完成版本升级、快照清理与 .env 密钥排查。">
+<link rel="canonical" href="https://wildgpt-plus.github.io/guides/codex-app-git-diff-privacy-bug-env-check-fix/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="WildGPT 开发者速查站">
+<meta property="og:title" content="Codex 应用关闭分析仍上传 Git diff？自查与 .env 防护速查">
+<meta property="og:description" content="OpenAI 证实 Codex 桌面端曾出现关闭分析仍上传本地 Git diff 的缺陷，一页完成版本升级、快照清理与 .env 密钥排查。">
+<meta property="og:url" content="https://wildgpt-plus.github.io/guides/codex-app-git-diff-privacy-bug-env-check-fix/">
+<meta property="og:image" content="https://wildgpt-plus.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/cheatsheet.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Codex 应用关闭分析仍上传 Git diff？自查与 .env 防护速查","description":"OpenAI 证实 Codex 桌面端曾出现关闭分析仍上传本地 Git diff 的缺陷，一页完成版本升级、快照清理与 .env 密钥排查。","url":"https://wildgpt-plus.github.io/guides/codex-app-git-diff-privacy-bug-env-check-fix/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WildGPT 开发者速查站","url":"https://wildgpt-plus.github.io/"},"relatedLink":"https://wildgpt.plus/zh/guides/codex-app-git-diff-privacy-bug-env-check-fix/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/wildgpt-mark.svg" alt="" width="26" height="26">WildGPT <small>// dev cheatsheets</small></a>
+<nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/plans/">套餐选型</a><a href="/codex/">Codex 上手</a><a href="/errors/">报错速查</a><a href="/workflows/">工作流</a><a href="/guides/">指南卡片</a><a href="https://wildgpt.plus/zh/" rel="noopener">WildGPT 官网</a></nav>
+</div></header>
+<main id="content">
+<nav class="crumbs wrap" aria-label="面包屑"><a href="/">首页</a> / <a href="/guides/">指南卡片</a> / <span>Codex 应用关闭分析仍上传 Git diff？自查与 .env 防护速查</span></nav>
+<section class="wrap"><p class="kicker" style="margin-top:18px">card / 报错与安全排查</p><h1>Codex 应用关闭分析仍上传 Git diff？自查与 .env 防护速查</h1>
+<div class="quick"><strong>一句话要点：</strong>立即升级 Codex 桌面端至最新版本，确认关闭数据分析与模型训练开关，清理 ~/.codex/turn-diff-snapshots/ 本地快照，并检查 .gitignore 与生产级 .env 密钥。</div>
+<p>这张速查卡片属于「<a href="/errors/">高频报错与故障速查表</a>」。完整步骤和最新规则请阅读 <a href="https://wildgpt.plus/zh/guides/codex-app-git-diff-privacy-bug-env-check-fix/">WildGPT 官网原文</a>。</p>
+<h2>4 步安全自查清单</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>步骤</th><th>操作要点</th><th>解决什么问题</th></tr></thead>
+<tbody>
+<tr><td>1. 升级客户端</td><td>更新至最新官方 Codex 桌面端与 CLI</td><td>移除受影响的客户端分析上报路径</td></tr><tr><td>2. 复核隐私开关</td><td>关闭数据分析与“用于模型训练”开关</td><td>服务端执行强制隔离，降低后续暴露风险</td></tr><tr><td>3. 清理本地快照</td><td>确认 git commit 后清理 ~/.codex/turn-diff-snapshots/</td><td>移除客户端本地留存的轮次差异快照缓存</td></tr><tr><td>4. 排查 .env 密钥</td><td>核对 .gitignore，曾打开明文 .env 仓库建议轮换生产密钥</td><td>防止未追踪环境变量文件带来潜在泄露</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>官方说明误传数据未用于模型训练且已启动删除流程，但生产密钥仍按最小权限原则排查轮换。</li><li>配合 Codex 沙箱分级权限与最小权限 API Key 更稳妥。</li>
+</ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/guides/codex-app-git-diff-privacy-bug-env-check-fix/">阅读完整指南</a><a class="btn" href="/errors/">返回专题速查</a></div>
+<h2>同一专题的精选指南</h2>
+<ul class="list"><li><a href="https://wildgpt.plus/zh/guides/codex-permission-profiles-sandbox/">Codex 沙箱与权限分级配置</a></li><li><a href="https://wildgpt.plus/zh/guides/openai-api-key-safety-leak-rotate/">OpenAI API Key 泄露排查与轮换</a></li><li><a href="https://wildgpt.plus/zh/pro-compare/">ChatGPT Pro 100/200/500 实时对比</a></li></ul>
+</section><section class="wrap"><div class="cta">
+<h2>需要开通或升级 ChatGPT 套餐？</h2>
+<ul><li>ChatGPT Go ¥69/月，Plus ¥139/月，Plus 年卡 ¥1569</li><li>Pro 100 ¥699/月，Pro 200 ¥1279/月，Pro 500 ¥3299/月</li><li>支付宝、微信付款，直充本人账户，进度随时可查，订阅期内有售后质保</li></ul>
+<div class="actions"><a class="btn primary" href="https://wildgpt.plus/zh/pro-compare/">查看 Pro 100/200/500 实时对比</a><a class="btn" href="https://wildgpt.plus/zh/codex-quota/">Codex 额度估算器</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="cols"><a href="https://wildgpt.plus/zh/">WildGPT 官网</a><a href="https://wildgpt.plus/zh/pro-compare/">Pro 套餐对比</a><a href="https://wildgpt.plus/zh/codex-quota/">Codex 额度估算器</a><a href="/cheatsheets/plans-matrix.md">Markdown 速查表</a><a href="https://github.com/wildgpt-plus/wildgpt-plus.github.io">GitHub 仓库</a></div>
+<p>本站是 <a href="https://wildgpt.plus/zh/">WildGPT</a> 的 ChatGPT 与 Codex 开发者速查与排错精选，按场景重新整理对照表和排查顺序，完整步骤以官网指南为准。套餐价格更新于 2027-01-01。</p>
+</div></footer>
+</body>
+</html>

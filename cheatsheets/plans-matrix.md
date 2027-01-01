@@ -34,3 +34,4 @@
 
 在线版：[套餐与额度选型速查](https://wildgpt-plus.github.io/plans/) · [Pro 100/200/500 实时对照中心](https://wildgpt.plus/zh/pro-compare/) · [Codex 额度估算器](https://wildgpt.plus/zh/codex-quota/) · [实时 prices.json](https://wildgpt.plus/prices.json) · [WildGPT 官网](https://wildgpt.plus/zh/)
 - [ChatGPT Dots 日常怎么用？Plus 额度怎么算](https://wildgpt.plus/zh/guides/chatgpt-dots-plus-worldwide-setup/)
+- [ChatGPT Pro 100 / 200 / 500 怎么选？2027 Codex 额度决策指南](https://wildgpt.plus/zh/guides/chatgpt-pro-100-vs-200-vs-500-codex-decision-guide/)

@@ -12,6 +12,7 @@
 | 内容无法显示 | Codex | 收窄任务范围，只给必要上下文，精简 AGENTS.md | [内容无法显示怎么办](https://wildgpt.plus/zh/guides/codex-content-cant-be-shown-fix/) |
 | 卡顿 / 加载慢 | Codex 桌面版 | 先分清单个会话还是整个应用 | [Codex 卡顿、加载慢怎么办](https://wildgpt.plus/zh/guides/codex-app-slow-freezing-fix/) |
 | Mac 打开就闪退 | Codex 桌面版 | 换成静态壁纸，检查多桌面设置 | [Codex Mac 桌面版闪退](https://wildgpt.plus/zh/guides/codex-desktop-mac-crash-on-launch-fix/) |
+| 关闭分析仍上传 Git diff | Codex 桌面端 | 升级最新版、清理 turn-diff-snapshots 并核查 .env 密钥 | [Codex Git diff 自查与防护](https://wildgpt.plus/zh/guides/codex-app-git-diff-privacy-bug-env-check-fix/) |
 | 正在重新连接 | Codex | 不必强开 TUN；改用系统代理或终端环境变量代理 | [Codex TUN 与重新连接排查](https://wildgpt.plus/zh/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/) |
 | 连不上 / 流式中断 | Codex | 先看服务状态，再查代理、防火墙和 TLS 检查 | [WebSocket 和代理排查](https://wildgpt.plus/zh/guides/codex-websocket-streaming-blocked-fix/) |
 | 发不出消息 | ChatGPT | 先看官方状态页，再查账号和网络 | [ChatGPT 故障发不出消息](https://wildgpt.plus/zh/guides/chatgpt-paid-plans-errors-nov-4/) |

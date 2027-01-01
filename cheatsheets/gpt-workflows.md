@@ -29,4 +29,6 @@
 - [GPT-6.3 Astra 感觉变笨怎么办？提示词提效](https://wildgpt.plus/zh/guides/gpt-6-3-astra-feels-worse-prompt-guide/)
 - [ChatGPT Skydive 桌面声控怎么用](https://wildgpt.plus/zh/guides/chatgpt-skydive-voice-desktop-control-guide/)
 
+- [GPT-6.3 Astra 长任务越写越差怎么办？分步执行与 PLAN.md 锚定](https://wildgpt.plus/zh/guides/gpt-6-3-astra-long-plan-quality-drop-step-by-step-fix/)
+
 在线版：[GPT-6.3 工作流精选](https://wildgpt-plus.github.io/workflows/) · [WildGPT 全部指南](https://wildgpt.plus/zh/guides/)

@@ -17,6 +17,10 @@
 
 ## 近期精选更新
 
+- [ChatGPT Pro 100 / 200 / 500 怎么选？2027 Codex 额度与套餐决策指南](https://wildgpt.plus/zh/guides/chatgpt-pro-100-vs-200-vs-500-codex-decision-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-pro-100-vs-200-vs-500-codex-decision-guide/)）
+- [GPT-6.3 Astra 长任务越写越差怎么办？超 200k 上下文拆步执行与文件锚定法](https://wildgpt.plus/zh/guides/gpt-6-3-astra-long-plan-quality-drop-step-by-step-fix/)（[速查卡片](https://wildgpt-plus.github.io/guides/gpt-6-3-astra-long-plan-quality-drop-step-by-step-fix/)）
+- [Codex 应用关闭分析仍上传 Git diff？受影响版本自查、清理快照与 .env 防护指南](https://wildgpt.plus/zh/guides/codex-app-git-diff-privacy-bug-env-check-fix/)（[速查卡片](https://wildgpt-plus.github.io/guides/codex-app-git-diff-privacy-bug-env-check-fix/)）
+
 - [GPT-6.3 Astra 感觉变笨怎么办？先查档位再改提示词](https://wildgpt.plus/zh/guides/gpt-6-3-astra-feels-worse-prompt-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/gpt-6-3-astra-feels-worse-prompt-guide/)）
 - [Codex 需要开 TUN 模式吗？频繁重新连接怎么排查](https://wildgpt.plus/zh/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/)（[速查卡片](https://wildgpt-plus.github.io/guides/codex-tun-mode-vs-system-proxy-reconnect-fix/)）
 - [ChatGPT Skydive 桌面声控怎么用？语音操作电脑速查](https://wildgpt.plus/zh/guides/chatgpt-skydive-voice-desktop-control-guide/)（[速查卡片](https://wildgpt-plus.github.io/guides/chatgpt-skydive-voice-desktop-control-guide/)）
